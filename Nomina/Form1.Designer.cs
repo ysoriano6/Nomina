@@ -45,6 +45,7 @@
             archivoToolStripMenuItem = new ToolStripMenuItem();
             operacionesToolStripMenuItem = new ToolStripMenuItem();
             importarExcelToolStripMenuItem1 = new ToolStripMenuItem();
+            tsmBorrar = new ToolStripMenuItem();
             btnValores = new Button();
             tbDt = new TextBox();
             txtDt = new Label();
@@ -57,7 +58,6 @@
             timer1 = new System.Windows.Forms.Timer(components);
             openFileDialog1 = new OpenFileDialog();
             backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
-            tsmBorrar = new ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
             splitContainer1.Panel1.SuspendLayout();
             splitContainer1.Panel2.SuspendLayout();
@@ -183,9 +183,16 @@
             // importarExcelToolStripMenuItem1
             // 
             importarExcelToolStripMenuItem1.Name = "importarExcelToolStripMenuItem1";
-            importarExcelToolStripMenuItem1.Size = new Size(180, 22);
+            importarExcelToolStripMenuItem1.Size = new Size(149, 22);
             importarExcelToolStripMenuItem1.Text = "Importar excel";
             importarExcelToolStripMenuItem1.Click += importarExcelToolStripMenuItem1_Click;
+            // 
+            // tsmBorrar
+            // 
+            tsmBorrar.Name = "tsmBorrar";
+            tsmBorrar.Size = new Size(149, 22);
+            tsmBorrar.Text = "Borrar ";
+            tsmBorrar.Click += borrarToolStripMenuItem_Click;
             // 
             // btnValores
             // 
@@ -270,13 +277,6 @@
             openFileDialog1.FileName = "openFileDialog1";
             openFileDialog1.Filter = "Excel|*.xlsx";
             // 
-            // tsmBorrar
-            // 
-            tsmBorrar.Name = "tsmBorrar";
-            tsmBorrar.Size = new Size(180, 22);
-            tsmBorrar.Text = "Borrar ";
-            tsmBorrar.Click += borrarToolStripMenuItem_Click;
-            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -285,7 +285,7 @@
             Controls.Add(splitContainer1);
             MainMenuStrip = menuStrip1;
             Name = "Form1";
-            Text = "Form1";
+            Text = "Nomina";
             splitContainer1.Panel1.ResumeLayout(false);
             splitContainer1.Panel1.PerformLayout();
             splitContainer1.Panel2.ResumeLayout(false);
